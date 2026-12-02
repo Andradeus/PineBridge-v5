@@ -1,0 +1,4 @@
+PORT=5000
+SECRET_TOKEN=seu_token_de_seguranca_aqui
+BROKER_API_KEY=sua_api_key_da_corretora
+BROKER_SECRET=seu_secret_da_corretora
